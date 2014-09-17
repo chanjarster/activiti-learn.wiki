@@ -133,7 +133,7 @@ public void signalBoundaryCatch() {
 }
 ```
 
-## singal boundary event捕获来自外部的signal
+## signal boundary event捕获来自外部的signal
 
 ![](http://www.chanjar.me/activiti/signal-boundary-catch-from-outside.png)
 
