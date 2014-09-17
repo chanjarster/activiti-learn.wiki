@@ -5,7 +5,7 @@ Signal有以下几个特点：
 1. Signal是会广播到所有process instance的
 2. Signal throw的时候不会中断正在执行的流程
 
-Signal Event就是捕获到Signal的事件，在BPMN里有三种不同的类型：
+Signal Event就是捕获到Signal的事件，在BPMN里有四种不同的类型：
 
 1. Signal Start Event
 2. Signal Boundary Event
