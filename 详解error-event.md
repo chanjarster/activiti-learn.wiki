@@ -18,6 +18,7 @@ Error Event在BPMN里有三种不同的类型：
 4. error event 总是会打断整个流程
 
 捕获error的规则：
+
 1. 如果error start event没有指定error，那么就捕获所有error
 2. 如果在整个process中没有定义过任何一个可能抛出的error（比如没有error end event，或者error end event没有设定error），那么也是捕获所有error
 3. 如果以上两种情况都不是，那么就只捕获匹配的error
