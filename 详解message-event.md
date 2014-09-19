@@ -1,5 +1,7 @@
 本文的完整java代码在[Github Activiti Learn](https://github.com/chanjarster/activiti-learn)项目的``MessageEventTest.java``文件里。如何运行参考项目的``Readme``。
 
+***
+
 message和signal一样是传播的，但是只能有一个subscriber，这个和JMS里的消息机制类似。message在Activiti里只是一种和外部系统连接的手段，因此需要开发人员在java代码里自行发送message给相应的process。
 
 Message Event就是捕获到Signal的事件，在BPMN里有三种不同的类型：
