@@ -43,6 +43,8 @@ public void timerIntermediateCatchEvent() throws InterruptedException {
 ```
 ## Timer Intermediate Catching Event 另一个例子
 
+![](http://www.chanjar.me/activiti/timer-intermediate-catch-event-lazy-2.png)
+
 这个例子里，我们在完成usertask1的时候在设定``duration``的值。
 
 需要注意的是，无论何时给变量值，必须要在流程走到那个Activity之前设置，否则流程引擎就会报错。
