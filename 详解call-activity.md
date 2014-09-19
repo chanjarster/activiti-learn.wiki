@@ -1,3 +1,5 @@
+本文的完整java代码在[Github Activiti Learn](https://github.com/chanjarster/activiti-learn)项目的``CallActivityTest.java``文件里。如何运行参考项目的``Readme``。
+
 之前我们讲到的sub process准确的来讲是embeded sub process，是内嵌在process里的。call activity是另一种启动sub process的方式，当流程走到call activity的时候会启动另一个process instance。
 
 call activity适合用来对复杂流程做重构，比如将非常复杂或者可以重用的sub process单独拿出来，做到流程的复用。
