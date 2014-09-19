@@ -1,5 +1,7 @@
 本文的完整java代码在[Github Activiti Learn](https://github.com/chanjarster/activiti-learn)项目的``TimerEventLazyTest.java``文件里。如何运行参考项目的``Readme``。
 
+***
+
 在前面我们已经讲解过什么是timer event，并且也提供了一些例子。但是这些例子里，我们都是在定义流程的时候就确定了时间参数。
 
 在复杂的业务系统里，我们往往需要在流程开始运行后才能确定时间参数，所以本文通过几个例子来说明如何做到这一点。
