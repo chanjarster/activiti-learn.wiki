@@ -1,5 +1,7 @@
 本文的完整java代码在[Github Activiti Learn](https://github.com/chanjarster/activiti-learn)项目的``TimerEventTest.java``文件里。如何运行参考项目的``Readme``。
 
+***
+
 Timer Event用一句话来说就是定时器，在BPMN里有三种不同的类型：
 
 1. Timer Start Event
