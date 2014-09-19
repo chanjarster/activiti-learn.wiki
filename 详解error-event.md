@@ -1,5 +1,7 @@
 本文的完整java代码在[Github Activiti Learn](https://github.com/chanjarster/activiti-learn)项目的``ErrorEventTest.java``文件里。如何运行参考项目的``Readme``。
 
+***
+
 Error Event在BPMN里有三种不同的类型：
 
 1. Error Start Event
