@@ -1,5 +1,7 @@
 本文的完整java代码在[Github Activiti Learn](https://github.com/chanjarster/activiti-learn)项目的``GatewayTest.java``文件里。如何运行参考项目的``Readme``。
 
+***
+
 gateway也许是BPMN中最常见的组件之一，几乎只要稍带一点业务逻辑的流程都会有gateway，本文将分别例举5种类型的gateway来讲解它们在activiti中的作用。
 
 ## 没有gateway
