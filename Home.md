@@ -5,3 +5,4 @@
 * [详解error event](详解error event)
 * [详解signal event](详解signal event)
 * [详解message event](详解message event)
+* [详解call activity](详解call activity)
