@@ -1,5 +1,7 @@
 本文的完整java代码在[Github Activiti Learn](https://github.com/chanjarster/activiti-learn)项目的``SignalEventTest.java``文件里。如何运行参考项目的``Readme``。
 
+***
+
 Signal有以下几个特点：
 
 1. Signal是会广播到所有process instance的
